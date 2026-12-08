@@ -28,10 +28,6 @@ A collection of small Python projects for learning and experimentation. Each pro
    python weather_aqi.py
    ```
 
-## Adding a new project
-
-Create a new folder for the project, add its code and a README that explains how to install and run it, then add a row to the table above.
-
 ## License
 
-Add your license here, for example MIT.
+This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
