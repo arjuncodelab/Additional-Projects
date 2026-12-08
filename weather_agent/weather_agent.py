@@ -1,6 +1,11 @@
 """Show the local weather and air quality report for the current IP location."""
 import requests
+# if using .env file, uncomment the following lines
+# import os 
+# from dotenv import load_dotenv
 
+# load_dotenv()
+# API_KEY = os.getenv("IPAPI_KEY")
 
 def weather_code_explain(code):
     """Return a text description of an Open-Meteo WMO weather code.
