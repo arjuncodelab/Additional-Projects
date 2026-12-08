@@ -23,7 +23,7 @@ A command-line Python script that detects your approximate location from your IP
 1. Download `weather_aqi.py` from this repository, or clone the repository:
 
    ```bash
-   git clone https://github.com/arjuncodelab/Python-Projects.git
+   git clone https://github.com/arjuncodelab/Additional-Projects.git
    cd Python-Projects/weather_agent
 
    ```
